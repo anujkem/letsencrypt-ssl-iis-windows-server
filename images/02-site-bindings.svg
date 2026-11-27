@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="IIS Site Bindings dialog">
+<rect width="640" height="290" fill="#f3f4f6"/>
+<rect width="640" height="30" fill="#fff"/><text x="12" y="20" font-family="Segoe UI,Arial" font-size="13" fill="#111">Site Bindings</text>
+<g font-family="Segoe UI,Arial" font-size="12.5" fill="#111">
+<rect x="14" y="44" width="470" height="170" fill="#fff" stroke="#9ca3af"/>
+<text x="22" y="62" font-weight="600">Type</text><text x="80" y="62" font-weight="600">Host Name</text><text x="230" y="62" font-weight="600">Port</text><text x="290" y="62" font-weight="600">IP Address</text>
+<line x1="14" y1="68" x2="484" y2="68" stroke="#d1d5db"/>
+<text x="22" y="88">https</text><text x="80" y="88">new.demo.com</text><text x="230" y="88">443</text><text x="290" y="88">192.168.60.8</text>
+<rect x="15" y="98" width="468" height="22" fill="#2563eb"/>
+<text x="22" y="114" fill="#fff">http</text><text x="80" y="114" fill="#fde047">new.demo.com</text><text x="230" y="114" fill="#fff">80</text><text x="290" y="114" fill="#fff">192.168.60.8</text>
+<g fill="#e5e7eb" stroke="#9ca3af"><rect x="504" y="44" width="110" height="28"/><rect x="504" y="80" width="110" height="28" fill="#fde68a" stroke="#d97706"/><rect x="504" y="116" width="110" height="28"/></g>
+<text x="540" y="63">Add...</text><text x="544" y="99" font-weight="600">Edit...</text><text x="535" y="135">Remove</text>
+<rect x="504" y="240" width="110" height="28" fill="#e5e7eb" stroke="#9ca3af"/><text x="540" y="259">Close</text>
+</g></svg>

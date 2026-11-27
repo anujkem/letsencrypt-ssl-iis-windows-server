@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" role="img" aria-label="PowerShell output listing IIS sites">
+<rect width="760" height="26" fill="#e5e7eb"/><text x="10" y="18" font-family="Segoe UI,Arial" font-size="12" fill="#111">Administrator: Windows PowerShell</text>
+<rect y="26" width="760" height="184" fill="#012456"/>
+<g font-family="Consolas,monospace" font-size="12.5" fill="#f1f5f9">
+<text x="12" y="50">PS C:\win-acme&gt; Get-Website | Select Name, ID, Bindings</text>
+<text x="12" y="76" fill="#fde047">Name              ID  Bindings</text>
+<text x="12" y="92" fill="#fde047">----              --  --------</text>
+<text x="12" y="112">Demo_Admin         6  192.168.60.12:90:</text>
+<text x="12" y="130">Demo_Web_Site     11  192.168.60.8:443:new.demo.com | 192.168.60.8:80:</text>
+<rect x="8" y="118" width="744" height="17" fill="#22c55e" opacity=".28"/>
+<text x="12" y="148">Demo_Api_Site     12  192.168.60.9:80: | 192.168.60.9:443:api.demo.com</text>
+<text x="12" y="166">Demo_Kiosk        10  192.168.60.12:180:</text>
+<text x="12" y="192" fill="#86efac">PS C:\win-acme&gt; _</text>
+</g></svg>

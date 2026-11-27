@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-label="win-acme success output">
+<rect width="760" height="26" fill="#e5e7eb"/><text x="10" y="18" font-family="Segoe UI,Arial" font-size="12" fill="#111">Administrator: Windows PowerShell</text>
+<rect y="26" width="760" height="304" fill="#012456"/>
+<g font-family="Consolas,monospace" font-size="12.5" fill="#f1f5f9">
+<text x="12" y="48" fill="#67e8f9">A simple Windows ACMEv2 client (WACS)</text>
+<text x="12" y="66">Connecting to https://acme-v02.api.letsencrypt.org/...</text>
+<text x="12" y="84" fill="#86efac">Connection OK!</text>
+<text x="12" y="108">[new.demo.com] Authorizing using http-01 validation (SelfHosting)</text>
+<text x="12" y="126" fill="#86efac">[new.demo.com] Authorization result: valid</text>
+<text x="12" y="144">Store with CertificateStore...</text>
+<text x="12" y="162">Adding certificate [Manual] new.demo.com in store WebHosting</text>
+<text x="12" y="180">Installing with IIS...</text>
+<text x="12" y="198">Turning on SNI for existing binding to avoid conflict</text>
+<text x="12" y="216">Updating existing https binding new.demo.com:443:192.168.60.8</text>
+<text x="12" y="234">Adding Task Scheduler entry: win-acme renew</text>
+<text x="12" y="252" fill="#fde047">Next renewal due after 2027-1-21</text>
+<text x="12" y="270" fill="#86efac">Certificate [Manual] new.demo.com created</text>
+<text x="12" y="298">PS C:\win-acme\win-acme.v2.2.9.1701.x64.trimmed&gt; _</text>
+</g></svg>
